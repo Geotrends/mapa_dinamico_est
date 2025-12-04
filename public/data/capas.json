@@ -1,0 +1,54 @@
+{
+  "capas": [
+    {
+      "id": "Construcciones",
+      "source": {
+        "type": "geojson",
+        "data": "/data/const.geojson"
+      },
+      "layers": [
+        {
+          "id": "Construcciones-fill",
+          "type": "fill",
+          "paint": {
+            "fill-color": "#5e5e5efe",
+            "fill-opacity": 0.85
+          }
+        },
+        {
+          "id": "Construcciones-outline",
+          "type": "line",
+          "paint": {
+            "line-color": "#3a3a3a",
+            "line-width": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "Establecimientos",
+      "source": {
+        "type": "geojson",
+        "data": "/data/est_src.geojson"
+      },
+      "layers": [
+        {
+          "id": "Establecimientos-fill",
+          "type": "fill",
+          "paint": {
+            "fill-color": "#000000ff",
+            "fill-opacity": 0.9
+          }
+        },
+        {
+          "id": "Establecimientos-outline",
+          "type": "line",
+          "paint": {
+            "line-color": "#c6a032",
+            "line-width": 1.3
+          }
+        }
+      ]
+    }
+  ]
+}

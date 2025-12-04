@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Visor de Ruido – Geotrends</title>
+
+    <!-- MapLibre -->
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.css" />
+    <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
+
+    <link rel="stylesheet" href="/css/styles.css" />
+</head>
+
+<body>
+
+<div id="map"></div>
+
+<!-- Botón flotante para abrir sidebar -->
+<div id="sidebarOpenBtn" class="sidebar-open-btn" onclick="toggleSidebar('right')">
+    ☰
+</div>
+<!-- Leyenda de ruido -->
+<div id="leyendaRuido" class="leyenda-ruido">
+    <h4>LAeq (dBA)</h4>
+
+    <div class="ley-item"><span style="background:#a1d99b"></span>35 ≤ … < 40</div>
+<div class="ley-item"><span style="background:#31a354"></span>40 ≤ … < 45</div>
+<div class="ley-item"><span style="background:#006d2c"></span>45 ≤ … < 50</div>
+<div class="ley-item"><span style="background:#fee391"></span>50 ≤ … < 55</div>
+<div class="ley-item"><span style="background:#fec44f"></span>55 ≤ … < 60</div>
+<div class="ley-item"><span style="background:#fe9929"></span>60 ≤ … < 65</div>
+<div class="ley-item"><span style="background:#ef3b2c"></span>65 ≤ … < 70</div>
+<div class="ley-item"><span style="background:#f768a1"></span>70 ≤ … < 75</div>
+<div class="ley-item"><span style="background:#74c476"></span>75 ≤ … < 80</div>
+<div class="ley-item"><span style="background:#0570b0"></span>80 ≤ … < 85</div>
+<div class="ley-item"><span style="background:#08306b"></span>> 85</div>
+</div>
+
+<!-- Spinner global -->
+<div id="spinner" class="spinner-overlay hidden">
+  <div class="spinner-box">
+      <div class="spinner"></div>
+      <p class="spinner-text">Calculando mapa…</p>
+  </div>
+</div>
+
+<!-- Control de capas -->
+<!-- Botón para mostrar/ocultar el panel -->
+<button id="toggleLayerControl" class="toggle-layer-btn">Capas ⯈</button>
+
+<div id="layerControl" class="layer-control hidden">
+    <h4>Capas</h4>
+    <div id="layerList"></div>
+</div>
+
+<!-- Sidebar derecho -->
+<div id="right" class="sidebar right collapsed">
+    <div class="sidebar-content rounded-rect">
+
+        <!-- Botón de abrir/cerrar -->
+        <div class="sidebar-toggle right" onclick="toggleSidebar('right')">←</div>
+
+        <h2>Mapa Dinámico</h2>
+        <p>Selecciona un establecimiento en la Avenida 33, para verificar su emisión</p>
+
+        <button id="btnGenerarMapa">
+            Generar mapa con estas fuentes
+        </button>
+
+    </div>
+</div>
+
+
+<script src="/js/main.js"></script>
+</body>
+</html>

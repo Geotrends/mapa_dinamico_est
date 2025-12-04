@@ -1,0 +1,8 @@
+{
+  "watch": ["server.js", "routes", "controllers"],
+  "ignore": [
+    "public/data/*",
+    "backend_python/*"
+  ],
+  "ext": "js,json"
+}
